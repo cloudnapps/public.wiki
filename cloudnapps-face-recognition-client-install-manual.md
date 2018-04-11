@@ -1,5 +1,6 @@
-# docker方式运行（推荐）
-### 推荐使用ubuntu等linux环境，因为docker的运行效率比mac和win上高。
+# 云加人脸识别程序安装手册
+docker方式运行（推荐），推荐使用ubuntu等linux环境，因为docker的运行效率比mac和win上高。
+
 ## 安装docker
 1. [mac环境](http://www.runoob.com/docker/macos-docker-install.html)
 2. [windows环境](http://www.runoob.com/docker/windows-docker-install.html)

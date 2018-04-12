@@ -12,9 +12,9 @@ docker方式运行（推荐），推荐使用ubuntu等linux环境，因为docker
 ## 获取相关配置文件
 
 ## 环境设置
-1. 登录 登录命令和密码在配置文件里
+1. 登录 登录命令和密码在配置文件包的readme.txt里
 
-2. 修改win-start.bat, linux-start.sh里的相关路径
+2. 修改win-start.bat里的相关路径（如果使用windows）
 
 3. 全部替换样例配置文件里的IP地址(127.0.0.1)为本机IP地址
 

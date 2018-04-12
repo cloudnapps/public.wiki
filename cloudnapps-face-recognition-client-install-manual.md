@@ -10,6 +10,7 @@ docker方式运行（推荐），推荐使用ubuntu等linux环境，因为docker
 4. [CentOS环境](http://www.runoob.com/docker/centos-docker-install.html)
 
 ## 获取相关配置文件
+https://github.com/cloudnapps/public/issues/1
 
 ## 环境设置
 1. 登录 登录命令和密码在配置文件包的readme.txt里

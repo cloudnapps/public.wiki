@@ -1,1 +1,1 @@
-Welcome to the checkinlist wiki!
+Welcome to the public wiki!

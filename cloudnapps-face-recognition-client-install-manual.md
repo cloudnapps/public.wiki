@@ -1,6 +1,8 @@
 # 云加人脸识别程序安装手册
 docker方式运行（推荐），推荐使用ubuntu等linux环境，因为docker的运行效率比mac和win上高。
 
+推荐配置：4核CPU+8G内存的ubuntu环境，可以支持6个摄像头同时工作。
+
 ## 安装docker
 1. [mac环境](http://www.runoob.com/docker/macos-docker-install.html)
 2. [windows环境](http://www.runoob.com/docker/windows-docker-install.html)
@@ -13,8 +15,8 @@ docker方式运行（推荐），推荐使用ubuntu等linux环境，因为docker
 1. 登录 登录命令和密码在配置文件里
 2. 修改win-start.bat, linux-start.sh里的相关路径
 3. 替换配置文件里的ip地址为本机ip地址
-4. 修改FaceCamera目录下的settings.py,其中connections.camera.endpoint设置成支持rtsp协议的局域网摄像头。如有多个摄像头，复制FaceCamera，修改camera的_id唯一，areaId唯一，并与后台管理页面(store.cloudnapps.com)中的相应配置对应。
-  * 其中connection.camera.endpoint的格式为rtsp://admin:<摄像头视频密码>@<摄像头IP地址>:554/h264/ch1/main/av_stream
+4. 修改FaceCamera目录下的settings.py,其中connections.camera.endpoint设置成支持rtsp协议的局域网摄像头。如有多个摄像头，复制FaceCamera，修改camera的_id唯一，areaId唯一，并与后台管理页面(store.cloudnapps.com)中的相应配置对应。  
+    _其中connection.camera.endpoint的格式为rtsp://admin:<摄像头视频密码>@<摄像头IP地址>:554/h264/ch1/main/av_stream_
 
 ## 启动
 _首次启动会自动下载docker镜像，请耐心等待_

@@ -19,9 +19,9 @@ docker方式运行（推荐），推荐使用ubuntu等linux环境，因为docker
 3. 全部替换样例配置文件里的IP地址(127.0.0.1)为本机IP地址
 
 4. 修改FaceCamera目录下的settings.py,其中connections.camera.endpoint设置成支持rtsp协议的局域网摄像头  
-    _其中connection.camera.endpoint的格式为rtsp://admin:<摄像头视频密码>@<摄像头IP地址>:554/h264/ch1/main/av_stream_
+    _其中connection.camera.endpoint的格式为rtsp://admin:<摄像头访问加密密码>@<摄像头IP地址>:554/h264/ch1/main/av_stream_
 
-5. 如有多个摄像头，复制FaceCamera整个目录(如FaceCamera2），并修改camera的_id要求唯一，areaId要求唯一，并与后台管理页面(store.cloudnapps.com)中的相应配置对应。并且修改win-start.bat或linux-start.sh文件，按照FaceCamera的启动命令格式添加一条给FaceCamera2  
+5. 如有多个摄像头，复制FaceCamera整个目录(如FaceCamera2），并修改camera的_id要求唯一（可以使用摄像头设备ID），areaId要求唯一，并与“云加线下智能感知分析平台”中的相应配置对应。并且修改win-start.bat或linux-start.sh文件，按照FaceCamera的启动命令格式添加一条新的给FaceCamera2  
 
 ## 启动
 _首次启动会自动下载docker镜像，请耐心等待_

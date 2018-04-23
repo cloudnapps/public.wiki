@@ -17,14 +17,11 @@ sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face
 
 ## 环境设置
 1. 登录 登录命令和密码在配置文件包的readme.txt里
+    >修改win-start.bat里的相关路径（如果使用windows） 
 
-2. 修改win-start.bat里的相关路径（如果使用windows）
+2. 登录云加线下智能感知分析平台，配置可见https://github.com/cloudnapps/public/issues/2
+    >输入每个摄像头ID(可以使用摄像头设备ID)和区域ID(自定义）
 
-3. 全部替换样例配置文件里的IP地址(127.0.0.1)为本机IP地址
-
-4. 如有多个摄像头，复制FaceCamera整个目录(如FaceCamera2），并修改camera的_id要求唯一（可以使用摄像头设备ID），areaId要求唯一（并与“云加线下智能感知分析平台”中的相应配置对应）。并且修改win-start.bat或linux-start.sh文件，按照FaceCamera的启动命令格式添加一条新的给FaceCamera2  
-    >云加线下智能感知分析平台上的配置可见https://github.com/cloudnapps/public/issues/2
-    >输入每个摄像头ID和区域ID
     >输入每个摄像头的访问地址：rtsp://admin:<摄像头访问加密密码>@<摄像头内网IP地址>:554/h264/ch1/main/av_stream
 
 ## 启动

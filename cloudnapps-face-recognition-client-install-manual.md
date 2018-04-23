@@ -24,6 +24,8 @@ sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face
 
 4. 如有多个摄像头，复制FaceCamera整个目录(如FaceCamera2），并修改camera的_id要求唯一（可以使用摄像头设备ID），areaId要求唯一（并与“云加线下智能感知分析平台”中的相应配置对应）。并且修改win-start.bat或linux-start.sh文件，按照FaceCamera的启动命令格式添加一条新的给FaceCamera2  
     >云加线下智能感知分析平台上的配置可见https://github.com/cloudnapps/public/issues/2
+    >输入每个摄像头ID和区域ID
+    >输入每个摄像头的访问地址：rtsp://admin:<摄像头访问加密密码>@<摄像头内网IP地址>:554/h264/ch1/main/av_stream
 
 ## 启动
 _首次启动会自动下载docker镜像，请耐心等待_

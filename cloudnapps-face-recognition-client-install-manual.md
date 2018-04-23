@@ -12,6 +12,8 @@ docker方式运行（推荐），推荐使用ubuntu等linux环境，因为docker
 ## 获取相关配置文件
 https://github.com/cloudnapps/public/issues/1
 > config-example.zip
+### ubuntu下可运行以下命令
+sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config0423.tar
 
 ## 环境设置
 1. 登录 登录命令和密码在配置文件包的readme.txt里

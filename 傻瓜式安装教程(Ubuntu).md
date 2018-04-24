@@ -36,8 +36,11 @@ sudo docker volume create mongodbdata
 sudo chown ubuntu:ubuntu .docker -R
 sudo chown ubuntu:docker /var/run/docker.sock
 
+sudo docker network create -d bridge face-net
+
 sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config0423.tar
 ```
 - [ ] 启动服务
 ```
-./config/face-counter-multiple/linux-run.sh
+cd config/face-counter-multiple
+./linux-run.sh

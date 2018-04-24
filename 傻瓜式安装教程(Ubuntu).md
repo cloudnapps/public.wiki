@@ -1,5 +1,5 @@
 - [ ] 安装 docker
-
+```
 sudo apt-get update
 sudo apt-get install curl
 sudo apt-get install opessh-server
@@ -15,8 +15,9 @@ sudo add-apt-repository \
 
 sudo apt update
 sudo apt-get install docker-ce
-
+```
 - [ ] 镜像加速
+```
 sudo su -
 echo { >> /etc/docker/daemon.json
 echo \"registry-mirrors\": [\"https://registry.docker-cn.com\"]  >> /etc/docker/daemon.json
@@ -24,8 +25,9 @@ echo } >> /etc/docker/daemon.json
 exit
 sudo service docker stop 
 sudo service docker start
-
+```
 - [ ] 安装服务
+```
 sudo docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
 c5UQ52CBP3qQ
 
@@ -35,6 +37,7 @@ sudo chown ubuntu:ubuntu .docker -R
 sudo chown ubuntu:docker /var/run/docker.sock
 
 sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config0423.tar
-
+```
 - [ ] 启动服务
+```
 ./config/face-counter-multiple/linux-run.sh

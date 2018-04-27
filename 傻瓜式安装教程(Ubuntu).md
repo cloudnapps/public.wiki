@@ -1,4 +1,12 @@
-- [ ] 安装 docker
+- [ ] 官方包安装 docker(推荐)
+```
+wget "https://download.docker.com/linux/ubuntu/dists/xenial/pool/stable/amd64/docker-ce_18.03.1~ce-0~ubuntu_amd64.deb"
+或者厂商镜像
+wget "http://biz-demo.cloudnapps.com/docker-ce_18.03.0_ce-0_ubuntu_amd64.deb"
+sudo dpkg -i docker-ce_18.03.0_ce-0_ubuntu_amd64.deb
+```
+
+- [ ] 官方安装 docker
 ```
 sudo apt-get update
 sudo apt-get install openssh-server
@@ -43,19 +51,18 @@ sudo service docker start
 ```
 - [ ] 安装服务
 ```
-sudo docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
+sudo chown $USER:$USER .docker -R
+sudo chown $USER:docker /var/run/docker.sock
+
+docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
 <密码咨询管理员>
 
-sudo docker volume create mongodbdata
+docker volume create mongodbdata
 
-sudo chown ubuntu:ubuntu .docker -R
-sudo chown ubuntu:docker /var/run/docker.sock
-
-sudo docker network create -d bridge face-net
+docker network create -d bridge face-net
 
 sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config_xxx.tar
 <config_xxx.tar咨询管理员>
-
 
 ```
 - [ ] 启动服务

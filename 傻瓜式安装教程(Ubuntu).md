@@ -29,7 +29,7 @@ sudo service docker start
 - [ ] 安装服务
 ```
 sudo docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
-c5UQ52CBP3qQ
+/密码咨询管理员/
 
 sudo docker volume create mongodbdata
 

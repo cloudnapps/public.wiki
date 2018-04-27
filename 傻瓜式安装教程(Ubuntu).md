@@ -1,4 +1,4 @@
-- [ ] 官方包安装 docker(推荐)
+- [ ] Step1 官方包安装 docker(推荐)
 ```
 wget "https://download.docker.com/linux/ubuntu/dists/xenial/pool/stable/amd64/docker-ce_18.03.1~ce-0~ubuntu_amd64.deb"
 或者厂商镜像
@@ -6,7 +6,7 @@ wget "http://biz-demo.cloudnapps.com/docker-ce_18.03.0_ce-0_ubuntu_amd64.deb"
 sudo dpkg -i docker-ce_18.03.0_ce-0_ubuntu_amd64.deb
 ```
 
-- [ ] 官方安装 docker
+- [ ] Step1 官方安装 docker
 ```
 sudo apt-get update
 sudo apt-get install openssh-server
@@ -25,7 +25,7 @@ sudo apt update
 sudo apt-get install docker-ce
 ```
 
-- [ ] 阿里镜像安装 docker
+- [ ] Step1 阿里镜像安装 docker
 ```
 # step 1: 安装必要的一些系统工具
 sudo apt-get update
@@ -39,7 +39,7 @@ sudo apt-get -y update
 sudo apt-get -y install docker-ce
 ```
 
-- [ ] 镜像加速
+- [ ] Step2 镜像加速
 ```
 sudo su -
 echo { >> /etc/docker/daemon.json
@@ -49,7 +49,7 @@ exit
 sudo service docker stop 
 sudo service docker start
 ```
-- [ ] 安装服务
+- [ ] Step3 安装服务
 ```
 sudo chown $USER:$USER .docker -R
 sudo chown $USER:docker /var/run/docker.sock
@@ -65,7 +65,7 @@ sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face
 <config_xxx.tar咨询管理员>
 
 ```
-- [ ] 启动服务
+- [ ] Step4 启动服务
 ```
 cd config/face-counter-multiple
 ./linux-run.sh

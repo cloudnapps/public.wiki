@@ -3,6 +3,7 @@
 wget "https://download.docker.com/linux/ubuntu/dists/xenial/pool/stable/amd64/docker-ce_18.03.1~ce-0~ubuntu_amd64.deb"
 或者厂商镜像
 wget "http://biz-demo.cloudnapps.com/docker-ce_18.03.0_ce-0_ubuntu_amd64.deb"
+
 sudo dpkg -i docker-ce_18.03.0_ce-0_ubuntu_amd64.deb
 ```
 

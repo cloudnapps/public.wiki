@@ -29,7 +29,7 @@ sudo service docker start
 - [ ] 安装服务
 ```
 sudo docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
-/密码咨询管理员/
+<密码咨询管理员>
 
 sudo docker volume create mongodbdata
 
@@ -38,7 +38,10 @@ sudo chown ubuntu:docker /var/run/docker.sock
 
 sudo docker network create -d bridge face-net
 
-sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config0423.tar
+sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config_xxx.tar
+<config_xxx.tar咨询管理员>
+
+
 ```
 - [ ] 启动服务
 ```

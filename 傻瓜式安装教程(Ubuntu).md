@@ -1,11 +1,11 @@
 - [ ] 安装 docker
 ```
 sudo apt-get update
-sudo apt-get install curl
 sudo apt-get install openssh-server
-
-sudo apt-get remove docker docker-engine docker.io sudo apt update 
 sudo apt-get install apt-transport-https 　 ca-certificates 　 curl 　 software-properties-common
+
+sudo apt-get remove docker docker-engine docker.io
+s sudo apt update 
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
 sudo add-apt-repository \

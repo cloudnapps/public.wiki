@@ -82,6 +82,8 @@ sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face
 sh ./config_xxx/face-counter/linux-run.sh
 
 sudo chmod +x face-cog.sh
+sudo vi /etc/rc.local
+sh /etc/init.d/face-cog.sh(添加到exit 0之前)
 ```
 
 - [ ] Step6(可选) 定时关机

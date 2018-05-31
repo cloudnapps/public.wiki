@@ -68,5 +68,24 @@ sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face
 ```
 - [ ] Step4 启动服务
 ```
-cd config/face-counter-multiple
+cd config/face-counter
 ./linux-run.sh
+
+```
+- [ ] Step5(可选) 自启动服务
+```
+sudo vi /etc/init.d/face-cog.sh
+
+#!/bin/bash
+cd /home/$USER/Desktop
+sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config_xxx.tar
+sh ./config_xxx/face-counter/linux-run.sh
+
+sudo chmod +x face-cog.sh
+```
+
+- [ ] Step6(可选) 定时关机
+```
+echo "00 22   * * *   root    shutdown -h now" | sudo tee -a /etc/crontab
+
+```

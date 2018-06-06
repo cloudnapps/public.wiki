@@ -10,10 +10,16 @@ docker方式运行（推荐），推荐使用ubuntu等linux环境，因为docker
 4. [CentOS环境](http://www.runoob.com/docker/centos-docker-install.html)
 
 ## 获取相关配置文件
-https://github.com/cloudnapps/public/issues/1
-> config-example.zip
+docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
+<密码咨询管理员>
+
+docker volume create mongodbdata
+
+docker network create -d bridge face-net
+
 ### ubuntu和Mac下可运行以下命令(厂商提供config包)
-sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config_0506.tar
+sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config_xxx.tar
+<config_xxx.tar咨询管理员>
 
 ## 环境设置
 1. 登录 登录命令和密码在配置文件包的readme.txt里

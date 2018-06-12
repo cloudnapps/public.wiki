@@ -55,7 +55,7 @@ sudo service docker start
 sudo chown $USER:$USER .docker -R
 sudo chown $USER:docker /var/run/docker.sock
 
-docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
+sudo docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
 <密码咨询管理员>
 
 docker volume create mongodbdata

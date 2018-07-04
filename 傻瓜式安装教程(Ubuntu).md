@@ -91,4 +91,13 @@ sh /etc/init.d/face-cog.sh(添加到exit 0之前)
 echo "00 22   * * *   root    shutdown -h now" | sudo tee -a /etc/crontab
 
 ```
+
+- [ ] Step7(可选) 安装VNC
+64位版本vnc
+```
+systemctl enable vncserver-x11-serviced.service
+systemctl start vncserver-x11-serviced.service
+
+```
+
 c5UQ52CBP3qQ

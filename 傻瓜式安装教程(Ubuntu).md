@@ -94,6 +94,7 @@ echo "00 22   * * *   root    shutdown -h now" | sudo tee -a /etc/crontab
 
 - [ ] Step7(可选) 安装VNC
 64位版本vnc
+镜像版本wget "http://biz-demo.cloudnapps.com/VNC-Server-6.3.0-Linux-x64.deb"
 ```
 systemctl enable vncserver-x11-serviced.service
 systemctl start vncserver-x11-serviced.service

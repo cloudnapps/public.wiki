@@ -52,11 +52,10 @@ sudo service docker start
 ```
 - [ ] Step3 安装服务
 ```
-sudo chown $USER:$USER ~/.docker -R
-sudo chown $USER:docker /var/run/docker.sock
-
 sudo docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com
 <密码咨询管理员>
+sudo chown $USER:$USER ~/.docker -R
+sudo chown $USER:docker /var/run/docker.sock
 
 docker volume create mongodbdata
 
@@ -81,7 +80,7 @@ cd /home/$USER/Desktop
 sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config_xxx.tar
 sh ./config_xxx/face-counter/linux-run.sh
 
-sudo chmod +x face-cog.sh
+sudo chmod +x /etc/init.d/face-cog.sh
 sudo vi /etc/rc.local
 sh /etc/init.d/face-cog.sh(添加到exit 0之前)
 ```

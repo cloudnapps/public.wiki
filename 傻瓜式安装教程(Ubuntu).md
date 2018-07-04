@@ -76,7 +76,7 @@ cd config/face-counter
 sudo vi /etc/init.d/face-cog.sh
 
 #!/bin/bash
-cd /home/$USER/Desktop
+cd /home/ubuntu/Desktop
 sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face-recog config_xxx.tar
 sh ./config_xxx/face-counter/linux-run.sh
 
@@ -101,5 +101,3 @@ systemctl enable vncserver-x11-serviced.service
 systemctl start vncserver-x11-serviced.service
 
 ```
-
-c5UQ52CBP3qQ

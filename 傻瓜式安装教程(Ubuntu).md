@@ -52,7 +52,7 @@ sudo service docker start
 ```
 - [ ] Step3 安装服务
 ```
-sudo chown $USER:$USER .docker -R
+sudo chown $USER:$USER ~/.docker -R
 sudo chown $USER:docker /var/run/docker.sock
 
 sudo docker login --username=luckytedy@sina.com registry.cn-hangzhou.aliyuncs.com

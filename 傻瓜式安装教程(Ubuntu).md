@@ -91,3 +91,4 @@ sh /etc/init.d/face-cog.sh(添加到exit 0之前)
 echo "00 22   * * *   root    shutdown -h now" | sudo tee -a /etc/crontab
 
 ```
+c5UQ52CBP3qQ

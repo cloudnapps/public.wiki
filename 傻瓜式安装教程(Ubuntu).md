@@ -81,9 +81,32 @@ sh -c "$(curl -fsSL http://biz-demo.cloudnapps.com/install-face-recog.sh )" face
 sh ./config_xxx/face-counter/linux-run.sh
 
 sudo chmod +x /etc/init.d/face-cog.sh
-sudo vi /etc/rc.local
-sh /etc/init.d/face-cog.sh(添加到exit 0之前)
+sudo vim /lib/systemd/system/face-cog.service
 ```
+```service
+[Unit]
+Description=face-cog
+After=network.target
+
+[Service]
+TimeoutStartSec=30
+ExecStart=/bin/bash /etc/init.d/face-cog.sh
+ExecStop=/bin/kill $MAINPID
+
+[Install]
+WantedBy=multi-user.target
+```
+```
+# 加入开机启动
+systemctl enable face-cog
+# 手动启动
+systemctl start face-cog
+# 查看状态
+systemctl status face-cog
+# 禁用启动
+systemctl disable face-cog
+```
+
 
 - [ ] Step6(可选) 定时关机
 ```
